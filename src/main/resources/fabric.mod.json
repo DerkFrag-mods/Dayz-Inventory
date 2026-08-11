@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "dayz-inventory",
+	"version": "${version}",
+	"name": "Dayz Inventory",
+	"description": "It's a mod based on the DayZ game inventory",
+	"authors": [
+		"DerkFrag"
+	],
+	"contact": {
+		"homepage": "https://www.youtube.com/@DerkFrag",
+		"sources": ""
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/dayz-inventory/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"inventoryz.DayzInventory"
+		],
+		"fabric-datagen": [
+			"inventoryz.DayzInventoryDataGenerator"
+		]
+	},
+	"mixins": [
+		"dayz-inventory.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
